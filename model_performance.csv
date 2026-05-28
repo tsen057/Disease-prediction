@@ -1,0 +1,4 @@
+Model,AUC,CV_AUC,CV_STD
+Logistic Regression,0.996,0.995,0.005
+Random Forest,0.994,0.991,0.011
+Gradient Boosting,0.994,0.991,0.012

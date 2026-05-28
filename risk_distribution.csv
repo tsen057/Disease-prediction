@@ -1,0 +1,4 @@
+risk_category,patient_count,avg_risk_score,malignant_count,malignant_pct
+Low Risk,191,0.05661256544502618,2,1.0
+Medium Risk,7,0.5514285714285714,6,85.7
+High Risk,204,0.961485294117647,204,100.0
